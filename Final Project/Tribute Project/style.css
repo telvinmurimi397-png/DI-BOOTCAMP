@@ -1,0 +1,325 @@
+:root {
+    --forest-green: #2f5d3d;
+    --deep-green: #1d3b2c;
+    --leaf-green: #7cb66d;
+    --sage: #dfead8;
+    --sand: #f5f1e6;
+    --text: #2f2f2f;
+    --muted: #556157;
+    --shadow: rgba(22, 42, 31, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(180deg, #edf5eb 0%, #f8f5ef 100%);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: var(--forest-green);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(29, 59, 44, 0.95);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 16px var(--shadow);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-brand {
+    display: inline-block;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--leaf-green), #a8d38b);
+    box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #ecf6ec;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+    opacity: 0.85;
+}
+
+#header {
+    background:
+        linear-gradient(rgba(26, 52, 39, 0.72), rgba(26, 52, 39, 0.72)),
+        url("https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1500&q=80") center/cover no-repeat;
+    text-align: center;
+    color: #fff;
+    padding: 120px 20px 90px;
+}
+
+#title {
+    font-family: "Merriweather", serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    max-width: 850px;
+    margin: 0 auto;
+    color: #eef7ee;
+}
+
+#main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+}
+
+#img-div {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px var(--shadow);
+    overflow: hidden;
+    margin: 0 auto 42px;
+    max-width: 900px;
+}
+
+#image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+#img-caption {
+    padding: 18px 22px;
+    font-size: 0.98rem;
+    text-align: center;
+    color: var(--muted);
+    background: #fffaf2;
+}
+
+#tribute-info {
+    background: rgba(255, 255, 255, 0.65);
+    padding: 32px 28px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(24, 45, 35, 0.08);
+}
+
+#tribute-info h2,
+#tribute-info h3,
+#timeline-section h3,
+#tributes-section h3,
+#more-info h3 {
+    font-family: "Merriweather", serif;
+    color: var(--deep-green);
+    margin-bottom: 16px;
+}
+
+#tribute-info p {
+    font-size: 1.05rem;
+    color: var(--text);
+}
+
+.quote {
+    margin: 32px auto;
+    padding: 26px 24px;
+    border-left: 6px solid var(--leaf-green);
+    background: #f3f9f2;
+    border-radius: 12px;
+    max-width: 780px;
+}
+
+.quote p {
+    font-family: "Merriweather", serif;
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-style: italic;
+    color: var(--deep-green);
+    margin-bottom: 10px;
+}
+
+.quote cite {
+    color: var(--muted);
+    font-style: normal;
+    font-weight: 600;
+}
+
+#timeline-section {
+    margin-top: 42px;
+}
+
+.timeline-title,
+.tributes-title {
+    font-size: clamp(1.5rem, 2vw, 2rem);
+}
+
+.timeline {
+    list-style: none;
+    margin-top: 18px;
+    display: grid;
+    gap: 16px;
+}
+
+.timeline li {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+    align-items: center;
+    background: #f8fbf6;
+    border: 1px solid #d9e7d9;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 5px 16px rgba(31, 54, 42, 0.04);
+}
+
+.year {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 90px;
+    min-height: 52px;
+    padding: 8px 12px;
+    background: linear-gradient(135deg, var(--forest-green), var(--leaf-green));
+    color: #fff;
+    font-weight: 700;
+    border-radius: 12px;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.15);
+}
+
+.desc {
+    color: var(--text);
+    font-size: 1rem;
+}
+
+#tributes-section {
+    margin-top: 42px;
+}
+
+.tributes-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.tribute-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f5f9f5 100%);
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(33, 52, 40, 0.08);
+    border: 1px solid #dae7d9;
+    padding: 24px 20px;
+}
+
+.tribute-text {
+    font-size: 1rem;
+    color: var(--text);
+    margin-bottom: 18px;
+}
+
+.tribute-author {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--forest-green);
+}
+
+#more-info {
+    margin-top: 42px;
+    padding: 30px 24px;
+    background: linear-gradient(135deg, #edf6ed, #f8f8f1);
+    border: 1px solid #d7e7d3;
+    border-radius: 18px;
+}
+
+#more-info p {
+    color: var(--text);
+    font-size: 1.05rem;
+}
+
+#tribute-link,
+.external-link {
+    font-weight: 700;
+}
+
+footer {
+    background: var(--deep-green);
+    color: #f7faf8;
+    text-align: center;
+    padding: 22px 20px;
+    font-size: 0.95rem;
+}
+
+/* Responsive design */
+@media (max-width: 780px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .timeline li {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .year {
+        justify-self: start;
+    }
+
+    .tributes-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    #header {
+        padding-top: 100px;
+    }
+
+    #tribute-info {
+        padding: 24px 18px;
+    }
+
+    .quote {
+        padding: 20px 18px;
+    }
+}
